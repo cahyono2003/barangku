@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987091948171",
+    "project_id": "barangku-4358f",
+    "storage_bucket": "barangku-4358f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987091948171:android:659297f93b47b8f8173a8e",
+        "android_client_info": {
+          "package_name": "com.cyonima.barang_ku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlLGbz_Hd5qcN-KWzYcPcHkX-r1A674bE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
